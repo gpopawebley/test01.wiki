@@ -14,8 +14,10 @@ ___
 
 2 this is 
 
-service xrdp start  
-service xrdp-sesman start  
+    service xrdp start  
+    service xrdp-sesman start  
+
+
 >apt-get remove gnome-core  >  
 service xrdp start  
 service xrdp-sesman start
